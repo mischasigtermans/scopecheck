@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmed - ScopeCheck</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            slate: {
+              950: '#020617',
+              900: '#0f172a',
+              800: '#1e293b',
+              700: '#334155',
+              400: '#94a3b8',
+              300: '#cbd5e1',
+            },
+            emerald: {
+              400: '#34d399',
+              500: '#10b981',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased min-h-screen flex flex-col">
+
+  <nav class="border-b border-slate-800/50">
+    <div class="max-w-5xl mx-auto px-6 py-4">
+      <a href="/" class="text-lg font-semibold tracking-tight">
+        <span class="text-emerald-400">Scope</span>Check
+      </a>
+    </div>
+  </nav>
+
+  <main class="flex-1 flex items-center justify-center px-6">
+    <div class="max-w-lg text-center py-20">
+      <div class="w-16 h-16 rounded-full bg-emerald-500/10 flex items-center justify-center mx-auto">
+        <svg class="w-8 h-8 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+        </svg>
+      </div>
+      <h1 class="mt-6 text-3xl md:text-4xl font-bold tracking-tight">Your report is on its way.</h1>
+      <p class="mt-4 text-lg text-slate-400 leading-relaxed">
+        We've received your order and started working on your competitive analysis. You'll receive your report via email within 48 hours.
+      </p>
+      <div class="mt-8 p-6 rounded-xl border border-slate-800 bg-slate-900/40 text-left">
+        <h2 class="text-sm font-semibold text-slate-300 uppercase tracking-wider">What happens next</h2>
+        <ul class="mt-4 space-y-3 text-slate-400">
+          <li class="flex gap-3">
+            <span class="text-emerald-400 font-medium">1.</span>
+            We research your market and identify 10+ competitors.
+          </li>
+          <li class="flex gap-3">
+            <span class="text-emerald-400 font-medium">2.</span>
+            We analyze pricing, traffic, positioning, and gaps.
+          </li>
+          <li class="flex gap-3">
+            <span class="text-emerald-400 font-medium">3.</span>
+            Your report lands in your inbox within 48 hours.
+          </li>
+        </ul>
+      </div>
+      <p class="mt-8 text-sm text-slate-500">
+        Questions? Reach us at <a href="mailto:hello@scopecheck.dev" class="text-slate-400 hover:text-white transition-colors">hello@scopecheck.dev</a>
+      </p>
+    </div>
+  </main>
+
+</body>
+</html>

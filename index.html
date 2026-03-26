@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScopeCheck - Competitive Analysis Reports for Indie Hackers</title>
+  <meta name="description" content="Know your competition before you build. Competitive analysis reports for indie hackers. 10+ competitors analyzed, delivered in 48 hours. $29 per report.">
+  <meta property="og:title" content="ScopeCheck - Know Your Competition Before You Build">
+  <meta property="og:description" content="Competitive analysis reports for indie hackers. Research that takes days, delivered in hours. $29.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://scopecheck.dev">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ScopeCheck - Know Your Competition Before You Build">
+  <meta name="twitter:description" content="Competitive analysis reports for indie hackers. Research that takes days, delivered in hours. $29.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            slate: {
+              950: '#020617',
+              900: '#0f172a',
+              800: '#1e293b',
+              700: '#334155',
+              600: '#475569',
+              400: '#94a3b8',
+              300: '#cbd5e1',
+              200: '#e2e8f0',
+              100: '#f1f5f9',
+            },
+            emerald: {
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .fade-bottom {
+      -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+      mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+  <!-- Nav -->
+  <nav class="border-b border-slate-800/50">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="text-lg font-semibold tracking-tight">
+        <span class="text-emerald-400">Scope</span>Check
+      </div>
+      <a href="#order" class="text-sm text-slate-400 hover:text-white transition-colors">Get a Report</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="max-w-5xl mx-auto px-6 pt-24 pb-20 md:pt-32 md:pb-28">
+    <div class="max-w-3xl">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1]">
+        Know your competition<br>before you build.
+      </h1>
+      <p class="mt-6 text-lg md:text-xl text-slate-400 max-w-2xl leading-relaxed">
+        Competitive analysis reports for indie hackers. Research that takes days, delivered in hours. <span class="text-white font-medium">$29.</span>
+      </p>
+      <a href="#order" class="mt-10 inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-8 py-4 rounded-lg text-lg transition-colors">
+        Get Your Report
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="border-t border-slate-800/50 bg-slate-900/30">
+    <div class="max-w-5xl mx-auto px-6 py-20 md:py-28">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight">How it works</h2>
+      <div class="mt-12 grid md:grid-cols-3 gap-8 md:gap-12">
+        <div>
+          <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center font-semibold text-sm">1</div>
+          <h3 class="mt-4 text-lg font-semibold">Describe your idea</h3>
+          <p class="mt-2 text-slate-400 leading-relaxed">Tell us what you're building and who it's for. Two minutes of your time.</p>
+        </div>
+        <div>
+          <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center font-semibold text-sm">2</div>
+          <h3 class="mt-4 text-lg font-semibold">We research</h3>
+          <p class="mt-2 text-slate-400 leading-relaxed">We analyze your market: competitors, pricing, traffic, gaps. The boring work you'd rather skip.</p>
+        </div>
+        <div>
+          <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center font-semibold text-sm">3</div>
+          <h3 class="mt-4 text-lg font-semibold">Get your report</h3>
+          <p class="mt-2 text-slate-400 leading-relaxed">Delivered to your inbox within 48 hours. Ready to act on.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's In The Report -->
+  <section class="border-t border-slate-800/50">
+    <div class="max-w-5xl mx-auto px-6 py-20 md:py-28">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight">What's in the report</h2>
+      <div class="mt-12 grid md:grid-cols-2 gap-6">
+        <div class="flex gap-4 p-5 rounded-lg border border-slate-800 bg-slate-900/40">
+          <svg class="w-5 h-5 text-emerald-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          <div>
+            <h3 class="font-semibold">10+ competitors analyzed</h3>
+            <p class="mt-1 text-sm text-slate-400">Pricing, positioning, and what they actually do well.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 p-5 rounded-lg border border-slate-800 bg-slate-900/40">
+          <svg class="w-5 h-5 text-emerald-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          <div>
+            <h3 class="font-semibold">Traffic and growth estimates</h3>
+            <p class="mt-1 text-sm text-slate-400">How much traffic each competitor gets and where it comes from.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 p-5 rounded-lg border border-slate-800 bg-slate-900/40">
+          <svg class="w-5 h-5 text-emerald-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          <div>
+            <h3 class="font-semibold">Pricing landscape</h3>
+            <p class="mt-1 text-sm text-slate-400">Who charges what, and why. So you don't guess on your pricing page.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 p-5 rounded-lg border border-slate-800 bg-slate-900/40">
+          <svg class="w-5 h-5 text-emerald-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          <div>
+            <h3 class="font-semibold">Feature gap analysis</h3>
+            <p class="mt-1 text-sm text-slate-400">What competitors miss. Where you can build something they don't have.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 p-5 rounded-lg border border-slate-800 bg-slate-900/40">
+          <svg class="w-5 h-5 text-emerald-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          <div>
+            <h3 class="font-semibold">Positioning recommendation</h3>
+            <p class="mt-1 text-sm text-slate-400">Where you can win. The angle the market hasn't covered yet.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 p-5 rounded-lg border border-slate-800 bg-slate-900/40">
+          <svg class="w-5 h-5 text-emerald-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          <div>
+            <h3 class="font-semibold">Market size indicators</h3>
+            <p class="mt-1 text-sm text-slate-400">Is this market big enough to bother? Data to answer that question.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sample Report Preview -->
+  <section class="border-t border-slate-800/50 bg-slate-900/30">
+    <div class="max-w-5xl mx-auto px-6 py-20 md:py-28">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Sample report</h2>
+      <p class="mt-3 text-slate-400">Here's what a real report looks like.</p>
+
+      <div class="mt-10 rounded-xl border border-slate-700 bg-slate-900 overflow-hidden shadow-2xl shadow-black/20">
+        <div class="px-6 py-4 border-b border-slate-700/50 flex items-center gap-3">
+          <div class="flex gap-1.5">
+            <div class="w-3 h-3 rounded-full bg-slate-700"></div>
+            <div class="w-3 h-3 rounded-full bg-slate-700"></div>
+            <div class="w-3 h-3 rounded-full bg-slate-700"></div>
+          </div>
+          <span class="text-sm text-slate-500 ml-2">ScopeCheck Report</span>
+        </div>
+
+        <div class="p-6 md:p-8 fade-bottom">
+          <div class="text-xs text-emerald-400 font-medium uppercase tracking-wider">Competitive Landscape Report</div>
+          <h3 class="mt-2 text-xl font-bold">Email Marketing for Creators</h3>
+          <p class="mt-1 text-sm text-slate-400">Prepared March 2026 &middot; 14 competitors identified</p>
+
+          <div class="mt-8">
+            <h4 class="text-sm font-semibold text-slate-300 uppercase tracking-wider mb-4">Competitor Comparison</h4>
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm">
+                <thead>
+                  <tr class="border-b border-slate-700">
+                    <th class="text-left py-3 pr-6 text-slate-400 font-medium">Competitor</th>
+                    <th class="text-left py-3 pr-6 text-slate-400 font-medium">Pricing</th>
+                    <th class="text-left py-3 pr-6 text-slate-400 font-medium">Est. Traffic</th>
+                    <th class="text-left py-3 text-slate-400 font-medium">Position</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="border-b border-slate-800">
+                    <td class="py-3 pr-6 font-medium">ConvertKit</td>
+                    <td class="py-3 pr-6 text-slate-300">$29-$79/mo</td>
+                    <td class="py-3 pr-6 text-slate-300">2.1M/mo</td>
+                    <td class="py-3 text-slate-300">Creator-first, newsletter + automation</td>
+                  </tr>
+                  <tr class="border-b border-slate-800">
+                    <td class="py-3 pr-6 font-medium">Buttondown</td>
+                    <td class="py-3 pr-6 text-slate-300">Free-$29/mo</td>
+                    <td class="py-3 pr-6 text-slate-300">180K/mo</td>
+                    <td class="py-3 text-slate-300">Developer-friendly, minimal</td>
+                  </tr>
+                  <tr class="border-b border-slate-800">
+                    <td class="py-3 pr-6 font-medium">Beehiiv</td>
+                    <td class="py-3 pr-6 text-slate-300">Free-$99/mo</td>
+                    <td class="py-3 pr-6 text-slate-300">890K/mo</td>
+                    <td class="py-3 text-slate-300">Newsletter growth + monetization</td>
+                  </tr>
+                  <tr class="border-b border-slate-800/50">
+                    <td class="py-3 pr-6 font-medium text-slate-500">Mailchimp</td>
+                    <td class="py-3 pr-6 text-slate-500">$13-$350/mo</td>
+                    <td class="py-3 pr-6 text-slate-500">14.2M/mo</td>
+                    <td class="py-3 text-slate-500">General purpose, SMB-focused</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="mt-8">
+            <h4 class="text-sm font-semibold text-slate-300 uppercase tracking-wider mb-3">Key Gaps Identified</h4>
+            <ul class="space-y-2 text-sm text-slate-400">
+              <li class="flex gap-2"><span class="text-emerald-400">-</span> No competitor offers built-in A/B testing for subject lines on free tiers</li>
+              <li class="flex gap-2"><span class="text-emerald-400">-</span> Creator analytics (revenue per subscriber) missing from 8 of 14 tools</li>
+              <li class="flex gap-2"><span class="text-emerald-400">-</span> Only 2 competitors offer native paid newsletter support without Stripe setup</li>
+            </ul>
+          </div>
+
+          <div class="mt-8">
+            <h4 class="text-sm font-semibold text-slate-300 uppercase tracking-wider mb-3">Positioning Recommendation</h4>
+            <p class="text-sm text-slate-400 leading-relaxed">The gap is in analytics-first email for creators who monetize directly. ConvertKit owns "creator email" but lacks revenue analytics. Beehiiv has monetization but targets newsletter-only businesses. A tool that...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 text-center">
+        <a href="#" class="text-sm text-emerald-400 hover:text-emerald-300 transition-colors">See Full Sample Report &#8594;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="border-t border-slate-800/50">
+    <div class="max-w-5xl mx-auto px-6 py-20 md:py-28">
+      <div class="max-w-xl mx-auto text-center">
+        <h2 class="text-2xl md:text-3xl font-bold tracking-tight">$29 per report</h2>
+        <p class="mt-3 text-slate-400">No subscription. No commitment. One report, one price.</p>
+
+        <div class="mt-10 p-8 rounded-xl border border-slate-700 bg-slate-900/60 text-left">
+          <div class="text-3xl font-bold">$29 <span class="text-lg font-normal text-slate-400">/ report</span></div>
+          <ul class="mt-6 space-y-3">
+            <li class="flex items-center gap-3 text-slate-300">
+              <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Delivered within 48 hours
+            </li>
+            <li class="flex items-center gap-3 text-slate-300">
+              <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              10+ competitors analyzed
+            </li>
+            <li class="flex items-center gap-3 text-slate-300">
+              <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Actionable positioning advice
+            </li>
+            <li class="flex items-center gap-3 text-slate-300">
+              <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Money-back guarantee if we can't find 10 competitors
+            </li>
+          </ul>
+          <a href="#order" class="mt-8 w-full inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-8 py-4 rounded-lg text-lg transition-colors">
+            Order Your Report - $29
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Form -->
+  <section id="order" class="border-t border-slate-800/50 bg-slate-900/30">
+    <div class="max-w-5xl mx-auto px-6 py-20 md:py-28">
+      <div class="max-w-xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Order your report</h2>
+        <p class="mt-3 text-slate-400">Fill in the details below. You'll be redirected to Stripe to pay, and we'll start your report immediately.</p>
+
+        <form id="order-form" class="mt-10 space-y-6" action="/create-checkout-session" method="POST">
+          <div>
+            <label for="email" class="block text-sm font-medium text-slate-300 mb-2">Email address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="you@example.com"
+              class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-colors"
+            >
+          </div>
+
+          <div>
+            <label for="building" class="block text-sm font-medium text-slate-300 mb-2">What are you building?</label>
+            <textarea
+              id="building"
+              name="building"
+              required
+              rows="3"
+              placeholder="e.g., A tool that helps freelancers track time and send invoices automatically"
+              class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-colors resize-none"
+            ></textarea>
+          </div>
+
+          <div>
+            <label for="audience" class="block text-sm font-medium text-slate-300 mb-2">Who is it for?</label>
+            <textarea
+              id="audience"
+              name="audience"
+              required
+              rows="2"
+              placeholder="e.g., Freelance designers and developers who bill hourly"
+              class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-colors resize-none"
+            ></textarea>
+          </div>
+
+          <div>
+            <label for="market" class="block text-sm font-medium text-slate-300 mb-2">What market or industry?</label>
+            <input
+              type="text"
+              id="market"
+              name="market"
+              required
+              placeholder="e.g., Freelancer tools, time tracking, invoicing"
+              class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-colors"
+            >
+          </div>
+
+          <div>
+            <label for="competitors" class="block text-sm font-medium text-slate-300 mb-2">Any competitors you already know about? <span class="text-slate-500">(optional)</span></label>
+            <textarea
+              id="competitors"
+              name="competitors"
+              rows="2"
+              placeholder="e.g., Toggl, Harvest, FreshBooks"
+              class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-colors resize-none"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            id="submit-btn"
+            class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-8 py-4 rounded-lg text-lg transition-colors flex items-center justify-center gap-2"
+          >
+            Pay $29 &amp; Get Your Report
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </button>
+
+          <p class="text-xs text-slate-500 text-center">Secure payment via Stripe. We never see your card details.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/50">
+    <div class="max-w-5xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <div>
+        <span class="text-emerald-400 font-medium">Scope</span>Check &middot; Built by Money Machine
+      </div>
+      <div>
+        Questions? <a href="mailto:hello@scopecheck.dev" class="text-slate-400 hover:text-white transition-colors">hello@scopecheck.dev</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('order-form').addEventListener('submit', function(e) {
+      var btn = document.getElementById('submit-btn');
+      btn.disabled = true;
+      btn.innerHTML = '<svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg> Redirecting to Stripe...';
+    });
+  </script>
+
+</body>
+</html>
